@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tenis Meja - M Ikhwan Riziq Ghifari</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+}
+
+nav h2 {
+    color: #00ffc3;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ffc3;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("tenismeja.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    animation: fadeIn 1.5s ease;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: #00ffc3;
+    color: black;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* CONTENT */
+.content {
+    padding: 100px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #00ffc3;
+}
+
+.content p {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    border-top: 1px solid #222;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px){
+    .hero h1 { font-size: 40px; }
+    .hero p { font-size: 18px; }
+    nav { padding: 15px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Tenis Meja</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#footer">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Tenis Meja</h1>
+        <p>Olahraga cepat yang melatih refleks, konsentrasi, dan strategi permainan.</p>
+        <a href="#tentang" class="btn">Pelajari Lebih Lanjut</a>
+    </div>
+</section>
+
+<section class="content" id="tentang">
+    <h2>Tentang Tenis Meja</h2>
+    <p>
+        Tenis meja adalah olahraga yang dimainkan oleh dua atau empat orang menggunakan bet dan bola kecil 
+        di atas meja yang dipisahkan oleh net. Permainan ini menuntut kecepatan reaksi, ketepatan pukulan, 
+        serta strategi yang matang untuk mengalahkan lawan.
+    </p>
+    <br>
+    <p>
+        Selain menyenangkan, tenis meja juga melatih koordinasi mata dan tangan, meningkatkan fokus, 
+        serta menjaga kebugaran tubuh. Olahraga ini dapat dimainkan secara tunggal maupun ganda.
+    </p>
+</section>
+
+<footer id="footer">
+    M Ikhwan Riziq Ghifari | NIM: D400230034
+</footer>
+
+</body>
+</html>
